@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>BSc.IT Semester 2 - FOC</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
+</head>
+<body>
+    <canvas id="petal-canvas"></canvas>
+
+    <div id="mask-ui" onclick="handleSecretClick()">
+        <h1>💫Beauty Of Journey💫</h1>
+        <p>Art of My World🌍</p>
+        <small>❤️Alway Keep Smilling❤️</small>
+    </div>
+
+    <div id="secret-ui" style="display: none;">
+        <div id="vault-modal" style="display:none;">
+            <div class="mobile-header">
+                <span>⭐ Secret Vault</span>
+                <button id="close-vault-btn" class="icon-btn">✕</button>
+            </div>
+            <div id="vault-grid"></div>
+            <div class="vault-upload-bar">
+                <label for="vault-input" class="main-btn">➕ Add to Vault</label>
+                <input type="file" id="vault-input" style="display:none" accept="image/*">
+            </div>
+        </div>
+
+        <div id="chat-box" style="display: none;">
+            <div class="mobile-header">
+                <button id="open-vault-btn" class="icon-btn">📁 Vault</button>
+                <span>Secure Portal</span>
+                <button id="logout-btn" class="icon-btn">Exit</button>
+            </div>
+            
+            <div id="messages"></div>
+            
+            <div class="mobile-input-bar">
+                <label for="camera-input" class="attach-btn">📷</label>
+                <input type="file" id="camera-input" style="display:none" accept="image/*" capture="environment">
+                
+                <label for="file-input" class="attach-btn">📎</label>
+                <input type="file" id="file-input" style="display:none" accept="image/*">
+                
+                <input type="text" id="msg-input" placeholder="Message..." autocomplete="off">
+                <button id="send-btn">➤</button>
+            </div>
+        </div>
+
+        <div id="login-box">
+            <div class="heart-pulse-main">❤</div>
+            <h2>Private Access</h2>
+            <button id="login-trigger-btn" class="main-btn">Unlock Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

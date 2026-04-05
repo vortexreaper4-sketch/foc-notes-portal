@@ -1,0 +1,51 @@
+body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; font-family: sans-serif; background: #fff; }
+#petal-canvas { position: fixed; top: 0; pointer-events: none; z-index: 999; }
+
+/* Mask UI */
+#mask-ui { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #fff; text-align: center; }
+
+/* Headers */
+.mobile-header { background: #ffccd5; padding: 15px; display: flex; justify-content: space-between; align-items: center; font-weight: bold; color: #7d4e57; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+
+/* Chat Layout */
+#chat-box { display: flex; flex-direction: column; height: 100vh; }
+#messages { flex: 1; overflow-y: auto; padding: 15px 15px 100px 15px; background: #fffcfc; }
+
+/* Bubbles */
+.msg { max-width: 80%; padding: 12px; margin: 6px 0; border-radius: 18px; font-size: 16px; -webkit-user-select: none; user-select: none; line-height: 1.4; }
+.sent { background: #ffb3c1; align-self: flex-end; color: #fff; border-bottom-right-radius: 2px; }
+.received { background: #f1f1f1; align-self: flex-start; color: #333; border-bottom-left-radius: 2px; }
+
+/* Fixed Bottom Bar (Fix for her phone) */
+.mobile-input-bar { 
+    display: flex; 
+    align-items: center; 
+    padding: 10px 10px 25px 10px; 
+    background: #fff; 
+    border-top: 1px solid #eee; 
+    position: fixed; 
+    bottom: 0; 
+    left: 0; 
+    width: 100%; 
+    box-sizing: border-box; 
+    z-index: 3000; 
+}
+
+#msg-input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 25px; margin: 0 10px; font-size: 16px; outline: none; background: #f9f9f9; }
+
+/* Buttons */
+.icon-btn { background: none; border: none; font-size: 18px; color: #7d4e57; font-weight: bold; }
+.main-btn { background: #ffb3c1; color: #fff; border: none; padding: 12px 30px; border-radius: 25px; font-weight: bold; margin-top: 20px; }
+.attach-btn { font-size: 22px; color: #ffb3c1; }
+#send-btn { background: #ff8fa3; color: #fff; border: none; min-width: 45px; height: 45px; border-radius: 50%; display: flex; justify-content: center; align-items: center; }
+
+/* Vault */
+#vault-modal { position: fixed; top: 0; width: 100%; height: 100%; background: #fff; z-index: 5000; display: flex; flex-direction: column; }
+#vault-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; overflow-y: auto; flex: 1; }
+#vault-grid img { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; }
+.vault-upload-bar { padding: 20px; text-align: center; background: #fff0f3; }
+
+/* Login Pulse */
+#login-box { text-align: center; padding-top: 20vh; }
+.heart-pulse-main { font-size: 80px; color: #ff8fa3; animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
